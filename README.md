@@ -52,7 +52,7 @@ flowchart LR
 
 ```bash
 curl -s -X POST https://n8n.saizul.com/webhook/tender-analyzer-api -H 'Content-Type: application/json' \
-  -d '{"lang":"English","tender":"Tenders must be submitted by 19 January 2027, 2:00 PM.\\nThe tenderer must have at least 5 years of experience in CCTV installation.\\nAudited financial statements for the last 3 years must be attached.","profile":"We have 7 years of experience in CCTV installation."}'
+  -d '{"lang":"English","tender":"Tenders must be submitted by 19 January 2027, 2:00 PM.\nThe tenderer must have at least 5 years of experience in CCTV installation.\nAudited financial statements for the last 3 years must be attached.","profile":"We have 7 years of experience in CCTV installation."}'
 ```
 
 ## Workflows (5)
